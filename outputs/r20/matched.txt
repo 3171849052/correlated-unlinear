@@ -1,0 +1,4 @@
+MF / independent matched variance, SGD and Adam
+[0.00649643 0.97341288]
+[[0.00649244 0.9732512 ]
+ [0.00650071 0.97357971]]

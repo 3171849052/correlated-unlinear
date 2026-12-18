@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "hashes": {
+    "config.json": "def24b95e5f858e5ad73e2a4f6d905de8bfc2acc60ebe9198872b78cf800d45b",
+    "indices.npy": "6bbb5e81584ecbc6ee932eb8947710bfc51410b71645119dc5f29a11177f2d19",
+    "reference_training_metrics.csv": "e57b2a6ed634643ad291da721ea31fc6c938165e421ac8169d985f1d559802a8",
+    "reference_eval.csv": "d60123a1ab11ad46d77b05741413eb517293e2ad35e9aba961c54e4e43ce68fb",
+    "G.npy": "99b917d48b365a1c995acd3064d0841876bc5076d29acf2a7db467f92d8017e8"
+  },
+  "eval": [
+    {
+      "step": 0,
+      "epoch": 0,
+      "accuracy": 0.19855263157894737,
+      "delta_pp": 0.0,
+      "eval_loss": 1.4062226867675782,
+      "train_loss": null
+    },
+    {
+      "step": 235,
+      "epoch": 1,
+      "accuracy": 0.8623684210526316,
+      "delta_pp": 66.38157894736842,
+      "eval_loss": 0.4366559640984786,
+      "train_loss": 0.7791944531758627
+    },
+    {
+      "step": 470,
+      "epoch": 2,
+      "accuracy": 0.8769736842105263,
+      "delta_pp": 67.8421052631579,
+      "eval_loss": 0.5022249563116776,
+      "train_loss": 0.4663082586924235
+    },
+    {
+      "step": 705,
+      "epoch": 3,
+      "accuracy": 0.8843421052631579,
+      "delta_pp": 68.57894736842105,
+      "eval_loss": 0.5273028544375771,
+      "train_loss": 0.5263979628245036
+    }
+  ],
+  "peak_reserved": 1983905792
+}

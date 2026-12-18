@@ -1,0 +1,10 @@
+exp_avg maximum absolute deviation 0.0
+exp_avg_sq maximum absolute deviation 1.4551915228366852e-11
+final parameters max absolute deviation 1.1920928955078125e-07
+v final float32 vs float64 max relative error 1.2019363861175236e-05
+true response maximum error 5.0306980803327406e-17
+coefficient relative L2 error 5.131051222803371e-16
+coefficient relative L2 error 1.3717495687657543e-15
+true response maximum error 6.938893903907228e-17
+coefficient relative L2 error 1.6067590004838193e-15
+coefficient relative L2 error 1.330479739552325e-15
