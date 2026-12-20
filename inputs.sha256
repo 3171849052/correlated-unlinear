@@ -1,7 +1,0 @@
-71de87ec66bc5737752a2502204dfa6d7fe9856ade3ea444dc6317789a4f13fb  ../data/ag_news/test.parquet
-7b5445b77b464fd790b356bf6aeda03b9db2ca4925122e79dce93b0b9850a620  ../data/ag_news/test.pt
-fc508d6d9868594e3da960a8cfeb63ab5a4746598b93428c224397080c1f52ee  ../data/ag_news/train.parquet
-5052b42522101b9c4ea98c559652e079b8dbde3015c9a785b3115178b3693166  ../data/ag_news/train.pt
-508e1f01aae55d73355cbdd82609be2f43ba5a0d3428837adbe56cf8391f8b39  ../models/bert-tiny/config.json
-dd152f8450c0579bd271ac0ccb4a88fa4f6a67d8035b7799dbf3a0fb7156d9d0  ../models/bert-tiny/pytorch_model.bin
-07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3  ../models/bert-tiny/vocab.txt

@@ -31,14 +31,14 @@ Thumbs.db
 *~
 
 # 环境快照中的本机绝对路径，公开依赖见 requirements.txt
-/coul_env.txt
-/env.diff
+/exp-1-correlated-noise-replay/coul_env.txt
+/exp-1-correlated-noise-replay/env.diff
 
 # 运行日志，仅保留报告对应的数值校验
-/logs/
+/exp-1-correlated-noise-replay/logs/
 *.log
-!/audit.log
-!/verify.log
+!/exp-1-correlated-noise-replay/audit.log
+!/exp-1-correlated-noise-replay/verify.log
 /runs/
 /wandb/
 
@@ -58,23 +58,31 @@ Thumbs.db
 *.npy
 *.npz
 
-# 实验输出默认忽略，仅发布图表、配置、汇总和逐次能量统计
-/outputs/*
-!/outputs/*.png
-!/outputs/figures.pdf
-!/outputs/config.json
-!/outputs/stage1_acceptance.json
-!/outputs/privacy.json
-!/outputs/pilot_privacy.json
-!/outputs/reference_eval.csv
-!/outputs/reference_training_metrics.csv
-!/outputs/r5/
-!/outputs/r20/
-/outputs/r*/*
-!/outputs/r*/trajectory.csv
-!/outputs/r*/dynamic.csv
-!/outputs/r*/means.csv
-!/outputs/r*/samples.csv.gz
-!/outputs/r20/strata.csv
-!/outputs/r20/matched.csv
-!/outputs/r20/matched.txt
+# 实验输出默认忽略，仅发布图表、配置、汇总统计
+/exp-1-correlated-noise-replay/outputs/*
+!/exp-1-correlated-noise-replay/outputs/*.png
+!/exp-1-correlated-noise-replay/outputs/figures.pdf
+!/exp-1-correlated-noise-replay/outputs/config.json
+!/exp-1-correlated-noise-replay/outputs/stage1_acceptance.json
+!/exp-1-correlated-noise-replay/outputs/privacy.json
+!/exp-1-correlated-noise-replay/outputs/pilot_privacy.json
+!/exp-1-correlated-noise-replay/outputs/reference_eval.csv
+!/exp-1-correlated-noise-replay/outputs/reference_training_metrics.csv
+!/exp-1-correlated-noise-replay/outputs/r5/
+!/exp-1-correlated-noise-replay/outputs/r20/
+/exp-1-correlated-noise-replay/outputs/r*/*
+!/exp-1-correlated-noise-replay/outputs/r*/trajectory.csv
+!/exp-1-correlated-noise-replay/outputs/r*/dynamic.csv
+!/exp-1-correlated-noise-replay/outputs/r*/means.csv
+!/exp-1-correlated-noise-replay/outputs/r20/strata.csv
+!/exp-1-correlated-noise-replay/outputs/r20/matched.csv
+!/exp-1-correlated-noise-replay/outputs/r20/matched.txt
+
+# 各实验的逐种子明细、逐次采样和打包归档仅在本地保留
+per_seed.csv
+samples.csv.gz
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
