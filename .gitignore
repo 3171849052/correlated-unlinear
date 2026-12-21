@@ -86,3 +86,9 @@ samples.csv.gz
 *.tar.gz
 *.tgz
 *.7z
+.opencode
+
+# 实验六只发布代码、报告、汇总表、图表及对应校验日志
+/exp-6-matched-variance-shared-v/.tmp/
+/exp-6-matched-variance-shared-v/*.so
+!/exp-6-matched-variance-shared-v/*/run.log

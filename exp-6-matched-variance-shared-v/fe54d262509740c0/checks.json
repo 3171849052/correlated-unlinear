@@ -1,0 +1,44 @@
+{
+  "reference": {
+    "max_error": 1.7763568394002505e-14,
+    "limit": 1e-12,
+    "passed": true
+  },
+  "iid": {
+    "max_error": 4.661382391191182e-12,
+    "limit": 1e-09,
+    "passed": true
+  },
+  "first": {
+    "max_error": 1.2261303083960229e-12,
+    "limit": 1e-09,
+    "passed": true
+  },
+  "variance": {
+    "max_error": 4.440892098500626e-16,
+    "limit": 1e-12,
+    "passed": true
+  },
+  "unit": {
+    "max_error": 6.661338147750939e-16,
+    "limit": 1e-12,
+    "passed": true
+  },
+  "correlation": {
+    "max_error": 2.220446049250313e-16,
+    "limit": 1e-12,
+    "passed": true
+  },
+  "rows": [
+    1903500,
+    11280,
+    64
+  ],
+  "unique": true,
+  "positive_finite": true,
+  "split": true,
+  "identity": true,
+  "iid_isolation": true,
+  "exp5_rtol": 1e-12,
+  "failures": []
+}
