@@ -7,6 +7,7 @@
 | [exp-3-six-group-replay](exp-3-six-group-replay/) | 六组配对重放，比较干净与加噪二阶矩 | [结果](exp-3-six-group-replay/six/README.md) |
 | [exp-4-stp-eight-groups](exp-4-stp-eight-groups/) | 八组 STP 稳定系数消融 v1.2 | [报告](exp-4-stp-eight-groups/c4f9e07d34877f53/README.md) |
 | [exp-5-stp-ten-groups](exp-5-stp-ten-groups/) | 十组 STP 稳定系数消融 v1.3，配对比较 MF 与 IID | [报告](exp-5-stp-ten-groups/v13_2529a416f952dd8b/README.md) |
+| [exp-7-local-cumulative-response](exp-7-local-cumulative-response/) | 五个累计起点下的等方差 Adam 与 STP 响应 | [报告](exp-7-local-cumulative-response/13b8320f50831c0b/README.md) |
 
 ## 复现
 

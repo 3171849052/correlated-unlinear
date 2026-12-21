@@ -1,0 +1,53 @@
+{
+  "inputs": {
+    "../../data/ag_news/train.parquet": "fc508d6d9868594e3da960a8cfeb63ab5a4746598b93428c224397080c1f52ee",
+    "../../data/ag_news/train.pt": "5052b42522101b9c4ea98c559652e079b8dbde3015c9a785b3115178b3693166",
+    "../../models/bert-tiny/config.json": "508e1f01aae55d73355cbdd82609be2f43ba5a0d3428837adbe56cf8391f8b39",
+    "../../models/bert-tiny/pytorch_model.bin": "dd152f8450c0579bd271ac0ccb4a88fa4f6a67d8035b7799dbf3a0fb7156d9d0",
+    "../../models/bert-tiny/vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "split": "e767159be605f0464ad9f3a4fd99e9233ad23bd80a0131d197dd6d7a5588262a",
+  "privacy": "475c17566b5e25a4a7afa3986bf58d121457d072595f88ab5b07d56f561eb21d",
+  "git": "28751978b696fc3d927d9d15526dd3652db38b9a",
+  "versions": {
+    "torch": "2.13.0+cu126",
+    "opacus": "1.6.0",
+    "transformers": "5.15.0",
+    "numpy": "2.4.4"
+  },
+  "cuda": "12.6",
+  "gpu": "NVIDIA GeForce RTX 2080 Ti",
+  "model": "bert-tiny eager frozen embeddings, 128 tokens",
+  "parameters": 413572,
+  "streams": "init and fixed order independent generators seed, dropout +1000, noise +2000, validation numpy 42",
+  "adam": [
+    0.9,
+    0.999,
+    1e-08
+  ],
+  "batch": 512,
+  "epochs": 3,
+  "tails": [
+    336,
+    192
+  ],
+  "code": {
+    "report.py": "f30c2fe394dd307f9a03334346b6c12aff2a836c6726293ccb1752a177956800",
+    "launch.py": "51723dfe01de40c530b93b9fba379cea41f48ccabb836ad66676b6807aaf87bb",
+    "smoke.py": "dfc894dd318fd090a3155e051a74739c589611a6cd8932a03913b4c1084f2492",
+    "privacy.py": "6afcb13cb0d262de367721b156629987058ff3a0583c68bdd439e5a5560306b3",
+    "check.py": "0a0e709e0e8ec67dbbf689289220806956253c21e9de2aa5b29177df6a7b1571",
+    "adaptive.py": "78ceb441f125190005e497c665764e9bb5a038c825b6e2ccb708ba63d980a6f7",
+    "train.py": "df636cbd1f17d001a64c43a07c0799ecd6ce465f7a56c6fb9e504856d17b0a7f",
+    "bench.py": "269963599b3019aa6220cc326e756cce994fbb0ddabc409662a031b5cd81e7b9"
+  },
+  "physical": 512,
+  "workers_per_gpu": 1,
+  "gpus": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "plan": "615877e658b1a72f96afc10a68ef4d400d012e52ec6c2bab5f8427d781f12879"
+}

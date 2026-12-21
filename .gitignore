@@ -92,3 +92,18 @@ samples.csv.gz
 /exp-6-matched-variance-shared-v/.tmp/
 /exp-6-matched-variance-shared-v/*.so
 !/exp-6-matched-variance-shared-v/*/run.log
+
+# 实验本地编译产物、临时目录与大型二进制数据
+.tmp/
+*.so
+*.o
+*.cubin
+*.fatbin
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.memmap
+*.tar.xz
+*.tar.zst
+*.tar.bz2
