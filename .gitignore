@@ -107,3 +107,21 @@ samples.csv.gz
 *.tar.xz
 *.tar.zst
 *.tar.bz2
+
+# 实验四仅发布可复核的配置、搜索记录、结果表、报告和图表
+/exp-4-accuracy/out/*
+!/exp-4-accuracy/out/manifest.json
+!/exp-4-accuracy/out/privacy.json
+!/exp-4-accuracy/out/selected.json
+!/exp-4-accuracy/out/directions.jsonl
+!/exp-4-accuracy/out/history.jsonl
+!/exp-4-accuracy/out/search.csv
+!/exp-4-accuracy/out/runs.csv
+!/exp-4-accuracy/out/main.csv
+!/exp-4-accuracy/out/ablation.csv
+!/exp-4-accuracy/out/seeds.csv
+!/exp-4-accuracy/out/results.md
+!/exp-4-accuracy/out/figures/
+/exp-4-accuracy/out/figures/*
+!/exp-4-accuracy/out/figures/*.png
+!/exp-4-accuracy/out/figures/*.svg
