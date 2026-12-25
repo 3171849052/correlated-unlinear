@@ -36,7 +36,11 @@ def base(ax):
     ax.grid(axis="y", alpha=0.18)
 
 
-for mode in ["full", "matched", "sensitivity"]:
+only_baselines = "--full-no-stp" in sys.argv
+modes = ["full_no_stp"] if only_baselines else ["full", "full_no_stp", "matched", "sensitivity"]
+for mode in modes:
+    full = mode in ("full", "full_no_stp")
+    curves = methods[:2] if mode == "full_no_stp" else methods
     bymethod = mode == "sensitivity"
     cols = 4 if bymethod else 3
     fig, axes = plt.subplots(
@@ -44,9 +48,9 @@ for mode in ["full", "matched", "sensitivity"]:
     )
     for ax, key in zip(axes.flat, methods if bymethod else starts):
         base(ax)
-        end = 706 - key if mode == "full" else 235
+        end = 706 - key if full else 235
         ax.set_title(key if bymethod else f"s = {key}")
-        for i, label in enumerate(starts if bymethod else methods):
+        for i, label in enumerate(starts if bymethod else curves):
             s, m = (label, key) if bymethod else (key, label)
             a = df[(df.start == s) & (df.method == m) & (df.length <= end)]
             ax.plot(
@@ -56,7 +60,7 @@ for mode in ["full", "matched", "sensitivity"]:
                 markevery=(5 + 9 * i, 76),
                 **style(i),
             )
-        if mode == "full":
+        if full:
             for epoch in [235, 470, 705]:
                 if epoch >= key:
                     ax.axvline(epoch - key + 1, c="gray", ls="--", lw=0.8)
@@ -66,6 +70,9 @@ for mode in ["full", "matched", "sensitivity"]:
     fig.supxlabel("Local length L")
     fig.supylabel("MF / IID cumulative energy")
     save(fig, mode)
+
+if only_baselines:
+    sys.exit(0)
 
 fig, axes = plt.subplots(1, 2, figsize=(10, 4), sharey=True, layout="constrained")
 heat, hs = plt.subplots(1, 2, figsize=(11, 4), layout="constrained")
