@@ -1,0 +1,36 @@
+# Exp9 仅纳入源码、复现配置、报告、图表和小型结果表。
+# 权重、矩阵、逐步诊断、原始曲线、日志和临时文件默认留在本地。
+/*
+!/.gitignore
+!/*.py
+!/README.md
+!/REPORT.md
+!/discussion.md
+!/config.json
+!/budget.txt
+!/environment.txt
+!/selection.json
+!/validation.csv
+!/test_by_seed.csv
+!/paired_summary.csv
+!/matrix_metrics.csv
+!/windows.csv
+!/epochs.csv
+!/boundary.png
+!/pairs.png
+!/tradeoff.png
+!/updates.png
+!/validation.png
+!/zoom.png
+!/config.sha256
+!/solve.sh
+!/protocol.txt
+!/diagnostic_epochs.csv
+!/solver_trace.csv
+!/rank.csv
+!/scale.csv
+!/grid.png
+!/response.png
+!/variance.png
+!/sensitivity.csv
+!/interpretation.md

@@ -1,0 +1,97 @@
+{
+  "lr": 0.0155884572681,
+  "clip": 10,
+  "batch": 512,
+  "physical": 512,
+  "epochs": 3,
+  "p": 211,
+  "tail": 480,
+  "split": 2026,
+  "val": [
+    2026
+  ],
+  "test": [
+    3026,
+    3027,
+    3028,
+    3029,
+    3030
+  ],
+  "grid": {
+    "A": [
+      0.01,
+      0.03,
+      0.05,
+      0.1,
+      0.2
+    ],
+    "B": [
+      0.6,
+      0.8,
+      1,
+      1.2,
+      1.5,
+      2
+    ],
+    "C": [
+      0.01,
+      0.03,
+      0.05,
+      0.1,
+      0.2
+    ],
+    "D": [
+      0.01,
+      0.03,
+      0.05,
+      0.1,
+      0.2
+    ],
+    "E": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ]
+  },
+  "pairs": [
+    16,
+    128
+  ],
+  "rng": [
+    81,
+    82
+  ],
+  "adam": [
+    0.9,
+    0.999,
+    1e-08
+  ],
+  "decay": 0,
+  "epsilon": 3,
+  "delta": 1e-05,
+  "steps": [
+    80,
+    320,
+    1280
+  ],
+  "kkt": 1e-06,
+  "tol": 0.0001,
+  "rank": [
+    "max last val accuracy seed 2026",
+    "min loss",
+    "mf",
+    "grid order"
+  ],
+  "turn": "strict interior peak plus check both endpoints, complete grid",
+  "champion": "best of five including fallback vs MF",
+  "solver": "augmented Lagrangian, 40 step blocks, penalty 10 rising up to 10000, LBFGS history 10",
+  "inputs": {
+    "base633.npz": "26c03cae73faedb6125a3d5a840f310b3efe09ffbf0dc00c23dbccef04b9f593",
+    "base12.npz": "1508341e9f5bdb290eeeff512b48fca4c76973da61d9db5989bae1b900fcbd7a",
+    "split.npz": "2b18d4bc7f78391de112c291605ce170307d96e65a6195acf095cfcbbe54ce14",
+    "protocol.txt": "e9570a880fe2181c6815f283c10d4bfb3a436daef5565a2a3c7e411a9e068385",
+    "../../data/ag_news/train.pt": "5052b42522101b9c4ea98c559652e079b8dbde3015c9a785b3115178b3693166"
+  }
+}
