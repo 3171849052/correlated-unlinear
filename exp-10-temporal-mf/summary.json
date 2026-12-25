@@ -1,0 +1,27 @@
+{
+  "validation": 28,
+  "tests": 55,
+  "steps": 52539,
+  "commit": "6f44a94809fe75e6bd9f44f409443d362825ff67",
+  "protocol": "e8680698d47a8b5e637d6cdf6e9be2067dfc83c3588a87adfc65f789755b22f2",
+  "selection": "edba42a5499da54464f053a7c88c9ebc925b70164312b5dcbf17309073e582e7",
+  "files": {
+    "bands.csv": "73a7595874231f5317cefc00873b53abc3908acecf4bd6f770e18887684808da",
+    "boundaries.csv": "2b66ff15057b62a823cce5ea804b65afe13535aa61100874b4bc405b35094ccb",
+    "ce.csv": "fc672372de0b476c7ae214f5ace34ffa0b186b1d2479271661ca4fc00873140f",
+    "checks.csv": "36ff824c98cb83ea70903413089ca7f5499f673951784dc671b98564225da6d3",
+    "curves.csv": "886b982c5a4cad51912b5b1880e4aae22c978cfe934b7f3d3329493d0c6131e8",
+    "diagnostic_epochs.csv": "e9c5daab775cfc869a92592d0ea0d6f944d616d011046a5c44fcf3d1149b2e30",
+    "diagnostics.csv": "14dc4eb36303abf7df6310098f1199ed4b3fe3a52bdd982cebf570dac26c9cb7",
+    "epochs.csv": "6897ce2f7f0f71b6fc30f090efde5b7100baa18ae765eba2583fc922eb9065bf",
+    "matrix_metrics.csv": "5b1f43af6ff16f8d3989b4140e3abd3236a8668a8f5b057344918fe4e9cf8cfa",
+    "paired_summary.csv": "fc62afc5d03c266a3ddffbe9c1552a9d676dc710cac4bfb9e48b8bb893bb616e",
+    "rank.csv": "b8dd261ae9aa433cd853c43bf39b092e0b297b67c23d904d1f804b88a88af9a7",
+    "sensitivity.csv": "bf515cf8c8a405ca8267ea15a3900f7f0ccfdb2527cf71e427f0ad5c8bef90c6",
+    "solver_trace.csv": "45ded05491ad90055bfa7df35417b7099b139113fc15831949d66555971452f3",
+    "spectrum.csv": "617e27423f171c407a1553e8d2862c6d94d7f02b41b3daafabe5eaca1ecfd2d8",
+    "test_by_seed.csv": "39ee2696b2670b58d237ce5a3f480e144d299b18db1dc1aa0dcd58d58c272a00",
+    "validation.csv": "b24b76a4bf87b4a34dba18ca29172702cf625db181a3c7f3036a46905540bbc4",
+    "windows.csv": "272a35def2800b8b488a5fb6de2d1d5b2a1c93dc1419820433d283e8a5627bbf"
+  }
+}

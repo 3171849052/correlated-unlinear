@@ -1,0 +1,125 @@
+{
+  "lr": 0.0155884572681,
+  "clip": 10,
+  "batch": 512,
+  "physical": 512,
+  "epochs": 3,
+  "p": 211,
+  "tail": 480,
+  "split": 2026,
+  "val": [
+    2026
+  ],
+  "test": [
+    3026,
+    3027,
+    3028,
+    3029,
+    3030
+  ],
+  "grid": {
+    "A": [
+      ""
+    ],
+    "B": [
+      0,
+      0.1,
+      0.3,
+      0.6,
+      0.9,
+      1
+    ],
+    "C": [
+      0,
+      0.9,
+      0.98,
+      0.99,
+      0.995,
+      1
+    ],
+    "D": [
+      -2,
+      -1,
+      0,
+      1,
+      2
+    ],
+    "E": [
+      0,
+      0.9,
+      0.98,
+      0.99,
+      0.995,
+      1
+    ],
+    "F": [
+      "S",
+      "H",
+      "99"
+    ]
+  },
+  "pairs": [
+    16,
+    128
+  ],
+  "rng": [
+    81,
+    82
+  ],
+  "adam": [
+    0.9,
+    0.999,
+    1e-08
+  ],
+  "decay": 0,
+  "epsilon": 3,
+  "delta": 1e-05,
+  "steps": [
+    80,
+    320,
+    1280
+  ],
+  "kkt": 1e-06,
+  "tol": 0.0001,
+  "rank": [
+    "max accuracy last epoch seed 2026",
+    "min loss",
+    "grid order"
+  ],
+  "turn": "strict interior peak plus check both endpoints, complete grid",
+  "champion": "C vs mf; always test group winners, A, FS,FH,F99,C0.99,mf,iid",
+  "solver": "projected LBFGS for orthogonal Gram, equality repair via Newton, projected gradient F",
+  "inputs": {
+    "base633.npz": "26c03cae73faedb6125a3d5a840f310b3efe09ffbf0dc00c23dbccef04b9f593",
+    "base12.npz": "1508341e9f5bdb290eeeff512b48fca4c76973da61d9db5989bae1b900fcbd7a",
+    "split.npz": "2b18d4bc7f78391de112c291605ce170307d96e65a6195acf095cfcbbe54ce14",
+    "protocol.txt": "d65fa796377f7cb8f2331d3ec1ba415e0162e0fb1777c0b17b1724928ca7a4a4",
+    "../../data/ag_news/train.pt": "5052b42522101b9c4ea98c559652e079b8dbde3015c9a785b3115178b3693166",
+    "../../models/bert-tiny/config.json": "508e1f01aae55d73355cbdd82609be2f43ba5a0d3428837adbe56cf8391f8b39",
+    "../../models/bert-tiny/pytorch_model.bin": "dd152f8450c0579bd271ac0ccb4a88fa4f6a67d8035b7799dbf3a0fb7156d9d0",
+    "../../models/bert-tiny/vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "bands": [
+    0,
+    0.004739336492890996,
+    0.1,
+    0.5
+  ],
+  "windows": [
+    1,
+    10,
+    50,
+    211,
+    633
+  ],
+  "reconstruction": 1e-08,
+  "sensitivity": 1e-08,
+  "offsets": [
+    0,
+    1000,
+    2000,
+    3000
+  ],
+  "commit": "6f44a94809fe75e6bd9f44f409443d362825ff67",
+  "confidence_t": 2.776
+}
